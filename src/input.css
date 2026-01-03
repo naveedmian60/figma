@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+
+body{
+    @apply bg-yellow-100;
+}
